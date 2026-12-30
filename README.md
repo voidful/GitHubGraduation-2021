@@ -5,6 +5,7 @@ This repository contains the [yearbook](https://education.github.com/graduation/
 
 The first 5,000 pull request successfully merged into the repository by May 27 will receive custom swag in the mail. 
 
+This checkout documents the 2021 yearbook. The dates and submission steps below refer to that event. If you are reviewing an existing entry, check its public fields in the [yearbook data](_data) and its corresponding [assets](assets) before sharing a copy.
 
 ## Privacy Notice 👀
 Consider that all the information that you add to this repository will be publicly available.
